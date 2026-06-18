@@ -3,7 +3,7 @@ import { Server } from "socket.io";
 import cors from "cors";
 import http from "http";
 import dotenv from "dotenv";
-import { connectionDB } from "./db/connectiondb.js";
+import { connectionDB } from "./db/connectionDB.js";
 import messageRoutes from "./routes/mesg.routes.js";
 import { socketHandler } from "./socket/socketHandler.js";
 dotenv.config();
